@@ -1,0 +1,136 @@
+/* Global basic styling */
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #1e293b;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* Nice navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  color: #fff;
+}
+
+.navbar-left a,
+.navbar-right a {
+  margin-right: 12px;
+  font-weight: 500;
+}
+
+.navbar-right span {
+  margin-right: 12px;
+  font-size: 0.9rem;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* Buttons */
+
+.btn {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #6366f1;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background-color: #4f46e5;
+  transform: translateY(-1px);
+}
+
+/* Forms */
+
+form input,
+form textarea,
+form select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-family: inherit;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+/* Question cards */
+
+.question-card {
+  border: 1px solid #e2e8f0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  transition: box-shadow 0.15s, transform 0.1s;
+}
+
+.question-card:hover {
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Filter form */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filters input,
+.filters select {
+  flex: 1;
+  min-width: 120px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 16px;
+    padding: 16px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
